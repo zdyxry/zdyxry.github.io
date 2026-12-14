@@ -53,8 +53,8 @@ description:
 
 [Welcome to the all new Bluefin](https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/)
 
-> Today we reach a major milestone, with Dakotaraptor going into Beta. We are focusing our efforts on a [BuildStream](https://buildstream.apache.org/) approach coupled with a [bootc](https://github.com/bootc-dev/bootc) delivery mechanism.
-> - [systemd-boot](https://www.freedesktop.org/software/systemd/man/latest/systemd-boot.html) as the bootloader, with full Secure Boot support with a self-signed key
+> Today we reach a major milestone, with Dakotaraptor going into Beta. We are focusing our efforts on a [BuildStream](https://buildstream.apache.org/) approach coupled with a [bootc](https://github.com/bootc-dev/bootc) delivery mechanism.   
+> - [systemd-boot](https://www.freedesktop.org/software/systemd/man/latest/systemd-boot.html) as the bootloader, with full Secure Boot support with a self-signed key    
 > - uutils as the default coreutils implementation. Thanks to Canonical for [sponsoring this work](https://discourse.ubuntu.com/t/carefully-but-purposefully-oxidising-ubuntu/56995)
 > - We wanted something more familiar for WSL users trying out Linux, so we offer two options, the first is Brian Ketelsen's `nsl`, which mimics WSL using systemd-nspawn containers. Limactl offers a traditional Ubuntu VM workflow.
 
@@ -65,6 +65,7 @@ description:
 [What Goes On Behind a GUI](https://internals-for-interns.com/posts/behind-a-gui/)
 
 > Modern graphical environments typically use a component called a compositor to bring these elements together. Rather than drawing directly onto the display, applications render into surfaces that can be combined by the compositor. It arranges these surfaces, applies visual effects and produces the final image that appears on screen.
+
 > There are two approaches to managing graphical content that are commonly referred to as immediate mode and retained mode. In an immediate-mode approach, our application issues drawing instructions whenever graphical output needs to be generated. In a retained-mode approach, we create objects that describe the graphical content and allow the toolkit to manage their rendering.
 
 ---
@@ -83,7 +84,7 @@ description:
 
 [Not Today, So Today](https://geekplux.com/posts/not-today-so-today/)
 
-> And the best way to get past that block is to start small. That's something else running taught me: start slow, finish strong.
+> And the best way to get past that block is to start small. That's something else running taught me: start slow, finish strong.   
 > As you can probably tell, this whole essay is me talking myself into doing the hard thing.
 
 ---
