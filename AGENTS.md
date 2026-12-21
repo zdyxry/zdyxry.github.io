@@ -144,6 +144,9 @@ uv run scripts/get_garmin_data.py --days 30
 ## 开发命令
 
 ```bash
+mise install            # 安装 mise.toml 中声明的工具（Node.js、prek）
+mise run hooks:install  # 安装 prek git pre-commit hook
+mise run hooks:run      # 对全部文件运行 prek hook
 npm run dev        # 启动开发服务器 (0.0.0.0:4321)
 npm run build      # 构建静态站点到 dist/
 npm run preview    # 预览构建结果 (0.0.0.0:4321)
@@ -160,6 +163,7 @@ npm run preview    # 预览构建结果 (0.0.0.0:4321)
 ## 注意事项
 
 - `src/data/running.json` 由 CI 自动更新，不要手动编辑
+- pre-commit hook 通过 prek 检查文章 frontmatter：`slug` 包含 `TBD` 占位符时会拦截提交（可用 `SKIP_TBD_SLUG_CHECK=1` 临时跳过）
 - `backlinks.json` 是构建产物，记录 wiki-link 反链关系
 - 文章从 Hugo 迁移而来，部分 frontmatter 同时包含 `date` 和 `slug` 以保持 URL 兼容
 - Python 脚本使用 [PEP 723](https://peps.python.org/pep-0723/) inline metadata 声明依赖，通过 `uv run` 直接执行无需额外安装

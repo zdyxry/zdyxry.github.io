@@ -57,9 +57,11 @@
 
 ## 常用命令
 
-| 命令                | 动作                                           |
-| :------------------ | :--------------------------------------------- |
-| `npm install`       | 安装依赖                                       |
+| 命令                    | 动作                                           |
+| :---------------------- | :--------------------------------------------- |
+| `mise install`          | 按 `mise.toml` 安装 Node.js 和 prek            |
+| `mise run hooks:install`| 安装 prek 的 git pre-commit hook               |
+| `npm install`           | 安装依赖                                       |
 | `npm run dev`       | 启动开发服务器（http://localhost:4321）        |
 | `npm run build`     | 构建生产站点到 `./dist/`                       |
 | `npm run preview`   | 本地预览构建结果                               |
@@ -78,6 +80,7 @@
 2. 使用 Wiki 链接语法 `[[文章标题]]` 创建内部链接
 3. 构建时会自动生成搜索索引和站点地图
 4. URL 重定向配置在 `url-mapping.json` 中
+5. 提交前会由 prek 执行 hook，frontmatter 中 `slug` 为 `TBD` 占位符时会被拦截
 
 ## 跑步数据
 
