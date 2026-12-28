@@ -1,7 +1,7 @@
 ---
 title: Weekly Issue-《局外人》
 date: "2026-12-27:00:00.000Z"
-slug: "Weekly-Issue-The-Stranger
+slug: "Weekly-Issue-The-Stranger"
 tags:
   - Weekly
 description:
